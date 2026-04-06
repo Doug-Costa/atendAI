@@ -1,0 +1,3 @@
+CREATE DATABASE IF NOT EXISTS evolution;
+GRANT ALL PRIVILEGES ON evolution.* TO 'atend_ai_user'@'%';
+FLUSH PRIVILEGES;
